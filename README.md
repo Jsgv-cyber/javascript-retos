@@ -1,4 +1,4 @@
-# Rueda Libre
+# Rueda Libre - parte javascript
 
 ## Descripción
 Programa que transforma los datos de una salida de ciclismo en un resumen legible. Calcula la conversión de kilómetros a millas, la duración en horas y minutos y la velocidad promedio.
