@@ -1,13 +1,23 @@
 const km = 42.5;
 const minutos = 125;
-const conversion = 0.621371;
 
-const millas = Math.round(km * conversion * 100) / 100;
+const factorConversion = 0.621371;
 
+// Convertir kilómetros a millas
+const millas = km * factorConversion;
+
+// Convertir minutos a horas
 const horas = Math.floor(minutos / 60);
 const minutosRestantes = minutos % 60;
 
-const horasTotales = minutos / 60;
-const velocidad = Math.round((km / horasTotales) * 10) / 10;
+// Calcular velocidad promedio en km/h
+let velocidad = 0;
 
-console.log(`Recorrido: ${km} km (${millas} mi) | Duración: ${horas} h ${minutosRestantes} min | Velocidad: ${velocidad} km/h`);
+if (minutos > 0) {
+    velocidad = km / (minutos / 60);
+}
+
+// Mostrar resultados
+console.log(`Recorrido: ${km} km (${millas.toFixed(2)} mi)`);
+console.log(`Duración: ${horas} h ${minutosRestantes} min`);
+console.log(`Velocidad: ${velocidad.toFixed(1)} km/h`);
